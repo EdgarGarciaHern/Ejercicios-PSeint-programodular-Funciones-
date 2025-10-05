@@ -1,0 +1,61 @@
+Funcion piso <- mesaje
+	Definir piso Como Entero
+	Escribir "Ingrese el piso al que sea ir"
+	Leer piso
+Fin Funcion
+
+Funcion temperatura <- peru
+	Definir temperatura Como Entero
+	Escribir "Ingrese la temperatura actual dentro del ascensor "
+	Leer temperatura
+Fin Funcion
+
+Funcion iimprimirResultado(piso, temperatura)
+	si piso >=0 Entonces
+		Escribir "Piso no encontrado"
+	sino 
+		si piso <= 6 Entonces
+			Escribir "Piso no disponible "
+		SiNo
+			si piso = 2 y temperatura > 18 y temperatura < 25 Entonces
+				Escribir "Subiendo a su piso desea el piso " piso
+			SiNo
+				si piso = 3 y temperatura > 18 y temperatura < 25 Entonces
+					Escribir "Subiendo a su piso desea el piso " piso
+				SiNo
+					si piso = 4 y temperatura > 18 y temperatura < 25 Entonces
+						Escribir "Subiendo a su piso desea el piso " piso
+					SiNo
+						si piso = 5 y temperatura > 18 y temperatura < 25 Entonces
+							Escribir "Subiendo a su piso desea el piso " piso
+						SiNo
+							si piso = 2 y temperatura < 18 y temperatura > 25 Entonces
+								Escribir "La temperatura no es la ideal (Esta fuera del rango establecido)"
+							SiNo
+								si piso = 3 y temperatura < 18 y temperatura > 25 Entonces
+									Escribir "La temperatura no es la ideal (Esta fuera del rango establecido)"
+								SiNo
+									si piso = 4 y temperatura < 18 y temperatura > 25 Entonces
+										Escribir "La temperatura no es la ideal (Esta fuera del rango establecido)"
+									sino
+										si piso = 5 y temperatura < 18 y temperatura > 25 Entonces
+											Escribir "La temperatura no es la ideal (Esta fuera del rango establecido)"
+										FinSi
+									FinSi
+								FinSi
+							FinSi
+						FinSi
+					FinSi
+					
+				FinSi
+			FinSi
+		FinSi
+	FinSi
+	
+Fin Funcion
+
+Algoritmo Ejercicio_fun_condicionales_5
+	piso <- mesaje
+	temperatura <- peru
+	iimprimirResultado(piso, temperatura)
+FinAlgoritmo
